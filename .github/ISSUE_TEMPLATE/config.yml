@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: SliceDraw website
+    url: https://slicedraw.com
+    about: Try the tools online — no account needed.
+  - name: Main source repository
+    url: https://github.com/cloudcatfun/slicedraw
+    about: Code, releases and technical issues.
